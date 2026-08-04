@@ -1,12 +1,7 @@
 con = 1
-
-print("=================================")
-print("    SMART STUDENT CALCULATOR")
-print("=================================\n")
-
 while(con == 1):
 
-    print("=================================")
+    print("\n=================================")
     print("    SMART STUDENT CALCULATOR")
     print("=================================\n")
     print("1. Basic Calculator")
@@ -101,5 +96,58 @@ while(con == 1):
         print("Total Credit : ",sumcredit)
         print(f"GPA : {GPA:.2f}")
         print("\n")
+    
+    elif choice == 3:
+        print("\n")
+        print("    FINAL SCORE CALCULATOR")
+        print("")
+
+        currentscore = float(input("Current Score : "))
+        finalfull = float(input("Final Exam Full Score : "))
+
+        print("\nTarget Grade")
+        print("A  =  80")
+        print("B+ =  75")
+        print("B  =  70")
+        print("C+ =  65")
+        print("C  =  60")
+        print("D+ =  55")
+        print("D  =  50")
+
+        target = input("\nEnter Target Grade : ").upper()
+
+        if target == "A":
+            targetscore = 80
+        elif target == "B+":
+            targetscore = 75
+        elif target == "B":
+            targetscore = 70
+        elif target == "C+":
+            targetscore = 65
+        elif target == "C":
+            targetscore = 60
+        elif target == "D+":
+            targetscore = 55
+        elif target == "D":
+            targetscore = 50
+        else:
+            targetscore = 0
+
+        need = targetscore - currentscore
+
+        print()
+
+        if need <= 0:
+            print("Congratulations!")
+            print("You already reached your target grade")
+        elif need > finalfull:
+            print("Impossible!")
+            print(f"You need {need:.2f} points")
+            print(f"But Final Exam has only {finalfull:.2f} points")
+        else:
+            print(f"You need {need:.2f} points")
+            print(f"out of {finalfull:.2f} points")
+
     elif choice == 7:
         con = 0
+        print("Thank you............")
