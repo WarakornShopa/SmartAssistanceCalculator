@@ -148,6 +148,35 @@ while(con == 1):
             print(f"You need {need:.2f} points")
             print(f"out of {finalfull:.2f} points")
 
+    elif choice == 4:
+
+        print("\n=================================")
+        print("       BMI CALCULATOR")
+        print("=================================")
+
+        weight = float(input("Weight (kg) : "))
+        height = float(input("Height (cm) : "))
+
+        height = height / 100
+
+        bmi = weight / (height ** 2)
+
+        print()
+
+        if bmi < 18.5:
+            status = "Underweight"
+        elif bmi < 23:
+            status = "Normal"
+        elif bmi < 25:
+            status = "Overweight"
+        elif bmi < 30:
+            status = "Obesity Level 1"
+        else:
+            status = "Obesity Level 2"
+
+        print(f"BMI : {bmi:.2f}")
+        print("Status :", status)
+
     elif choice == 7:
         con = 0
         print("Thank you............")
