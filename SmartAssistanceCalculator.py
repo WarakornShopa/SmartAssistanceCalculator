@@ -1,7 +1,4 @@
 con = 1
-subjects = []
-credits = []
-scores = []
 
 print("=================================")
 print("    SMART STUDENT CALCULATOR")
@@ -46,6 +43,11 @@ while(con == 1):
         print("\n--------------------------------------------------------------------\n")
 
     if (choice == 2):
+        subjects = []
+        credits = []
+        scores = []
+        weigth = []
+        grade = []
         subcon = 1
         while subcon == 1:
             tempsub = input("subject : ")
@@ -64,19 +66,35 @@ while(con == 1):
             tempgrade = "F"
             if scores[i] >= 80:
                 tempgrade = "A"
+                grade.append(4.0)
             elif scores[i] >= 75:
                 tempgrade = "B+"
+                grade.append(3.5)
             elif scores[i] >= 70:
                 tempgrade = "B"
+                grade.append(3.0)
             elif scores[i] >= 65:
                 tempgrade = "C+"
+                grade.append(2.5)
             elif scores[i] >= 60:
                 tempgrade = "C"
+                grade.append(2.0)
             elif scores[i] >= 55:
                 tempgrade = "D+"
+                grade.append(1.5)
             elif scores[i] >= 50:
                 tempgrade = "D"
+                grade.append(1)
             else:
                 tempgrade = "F"
+                grade.append(0)
             print(f"{subjects[i]:<15}{credits[i]:<8}{tempgrade:<8}{scores[i]:<8}")
+        print("-----------------------------------------")
+        sumcredit = sum(credits)
+        for i in range(len(subjects)):
+            weigth.append(grade[i] * credits[i])
+        sumweight = sum(weigth)
+        GPA = sumweight/sumcredit
+        print("Total Credit : ",sumcredit)
+        print(f"GPA : {GPA:.2f}")
         print("\n")
