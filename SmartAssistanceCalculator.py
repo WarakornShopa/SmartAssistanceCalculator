@@ -15,7 +15,7 @@ while(con == 1):
 
     if choice == 1:
         print("\n--------------------------------------------------------------------")
-        print("info : This is for narmal calculation using + - * / **")
+        print("info : This is for normal calculation using + - * / **")
         print("--------------------------------------------------------------------")
         first_number = float(input("\nPlease put your first number : "))
         operator = input("Please choose your opperation (+,-,*,/,**) : ")
@@ -40,6 +40,9 @@ while(con == 1):
         print("\n--------------------------------------------------------------------\n")
 
     elif (choice == 2):
+        print("\n--------------------------------------------------------------------")
+        print("info : This is for calculating GPA and see the grade table")
+        print("--------------------------------------------------------------------")
         subjects = []
         credits = []
         scores = []
@@ -97,9 +100,9 @@ while(con == 1):
         print("\n")
     
     elif choice == 3:
-        print("\n")
-        print("    FINAL SCORE CALCULATOR")
-        print("")
+        print("\n--------------------------------------------------------------------")
+        print("info : This is for calculating how much score you want foe the grade you target")
+        print("--------------------------------------------------------------------")
 
         currentscore = float(input("Current Score : "))
         finalfull = float(input("Final Exam Full Score : "))
@@ -149,9 +152,9 @@ while(con == 1):
 
     elif choice == 4:
 
-        print("\n=================================")
-        print("       BMI CALCULATOR")
-        print("=================================")
+        print("\n--------------------------------------------------------------------")
+        print("info : This is for calculating BMI")
+        print("--------------------------------------------------------------------")
 
         weight = float(input("Weight (kg) : "))
         height = float(input("Height (cm) : "))
@@ -178,9 +181,9 @@ while(con == 1):
     
     elif choice == 5:
 
-        print("\n=================================")
-        print("     COMPOUND INTEREST")
-        ("=================================")
+        print("\n--------------------------------------------------------------------")
+        print("info : This is for calculating Compound Interest")
+        print("--------------------------------------------------------------------")
 
         money = float(input("Initial Money : "))
         rate = float(input("Interest Rate (%) : "))
