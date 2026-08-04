@@ -9,8 +9,7 @@ while(con == 1):
     print("3. Final Score Calculator")
     print("4. BMI Calculator")
     print("5. Compound Interest")
-    print("6. Unit Converter")
-    print("7. Exit")
+    print("6. Exit")
 
     choice = int(input("\nPlease input your choice : "))
 
@@ -176,7 +175,23 @@ while(con == 1):
 
         print(f"BMI : {bmi:.2f}")
         print("Status :", status)
+    
+    elif choice == 5:
 
-    elif choice == 7:
+        print("\n=================================")
+        print("     COMPOUND INTEREST")
+        ("=================================")
+
+        money = float(input("Initial Money : "))
+        rate = float(input("Interest Rate (%) : "))
+        year = int(input("Years : "))
+
+        result = money * ((1 + rate/100) ** year)
+
+        print()
+        print(f"Money after {year} years : {result:.2f} Baht")
+        print(f"Profit : {result-money:.2f} Baht")
+
+    elif choice == 6:
         con = 0
         print("Thank you............")
