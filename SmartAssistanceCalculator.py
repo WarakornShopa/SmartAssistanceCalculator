@@ -101,3 +101,5 @@ while(con == 1):
         print("Total Credit : ",sumcredit)
         print(f"GPA : {GPA:.2f}")
         print("\n")
+    elif choice == 7:
+        con = 0
