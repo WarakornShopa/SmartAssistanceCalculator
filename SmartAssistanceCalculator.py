@@ -18,7 +18,7 @@ while(con == 1):
         print("info : This is for normal calculation using + - * / **")
         print("--------------------------------------------------------------------")
         first_number = float(input("\nPlease put your first number : "))
-        operator = input("Please choose your opperation (+,-,*,/,**) : ")
+        operator = input("Please choose your operation (+,-,*,/,**) : ")
         second_number = float(input("please put your second number : "))
         result = 0
 
@@ -35,6 +35,8 @@ while(con == 1):
                 result = first_number / second_number
         elif operator == "**":
             result = first_number ** second_number
+        else:
+            print("Invalid Operator")
 
         print("\nresult :",result)
         print("\n--------------------------------------------------------------------\n")
@@ -198,3 +200,6 @@ while(con == 1):
     elif choice == 6:
         con = 0
         print("Thank you............")
+
+    else:
+        print("Invalid Choice")
