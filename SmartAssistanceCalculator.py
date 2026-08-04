@@ -23,9 +23,9 @@ while(con == 1):
         print("\n--------------------------------------------------------------------")
         print("info : This is for narmal calculation using + - * / **")
         print("--------------------------------------------------------------------")
-        first_number = int(input("\nPlease put your first number : "))
+        first_number = float(input("\nPlease put your first number : "))
         operator = input("Please choose your opperation (+,-,*,/,**) : ")
-        second_number = int(input("please put your second number : "))
+        second_number = float(input("please put your second number : "))
         result = 0
 
         if operator == "+":
@@ -35,18 +35,21 @@ while(con == 1):
         elif operator == "*":
             result = first_number * second_number
         elif operator == "/":
-            result = first_number / second_number
+            if second_number == 0:
+                print("Cannot divide by zero")
+            else:
+                result = first_number / second_number
         elif operator == "**":
             result = first_number ** second_number
 
         print("\nresult :",result)
         print("\n--------------------------------------------------------------------\n")
 
-    if (choice == 2):
+    elif (choice == 2):
         subjects = []
         credits = []
         scores = []
-        weigth = []
+        weight = []
         grade = []
         subcon = 1
         while subcon == 1:
@@ -92,8 +95,8 @@ while(con == 1):
         print("-----------------------------------------")
         sumcredit = sum(credits)
         for i in range(len(subjects)):
-            weigth.append(grade[i] * credits[i])
-        sumweight = sum(weigth)
+            weight.append(grade[i] * credits[i])
+        sumweight = sum(weight)
         GPA = sumweight/sumcredit
         print("Total Credit : ",sumcredit)
         print(f"GPA : {GPA:.2f}")
