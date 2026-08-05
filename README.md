@@ -49,6 +49,6 @@ During this project, I learned:
 
 <------ Group Grading Rubric ------>
 
-| นายวรากร โสภา | Project Planning, Program Design | 33% |
-| นายนันทกร โนนกลาง | Programming, Feature Development | 34% |
+| นายวรากร โสภา | Project Planning, Program Design | 34% |
+| นายนันทกร โนนกลาง | Programming, Feature Development | 33% |
 | นายณัฐกิตติ์ กุลวงศ์ | Debugging, Testing, Documentation | 33% |
