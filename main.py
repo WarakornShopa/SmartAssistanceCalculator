@@ -2,7 +2,7 @@ con = 1
 while(con == 1):
 
     print("\n=================================")
-    print("    SMART STUDENT CALCULATOR")
+    print("    SMART ASSISTANCE CALCULATOR")
     print("=================================\n")
     print("1. Basic Calculator")
     print("2. GPA Calculator")
